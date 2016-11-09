@@ -1,4 +1,4 @@
-Comparison of _bass_ and _armips_ for N64.
+Comparison of the N64 modes in [bass](https://github.com/ARM9/bass) and [armips](https://github.com/Kingcom/armips).
 
 ## Project ##
 
