@@ -17,7 +17,7 @@ Comparison of _bass_ and _armips_ for N64.
 | No      | **Yes** | FP register name support |
 | No      | **Yes** | COP0 register name support |
 | No      | **Yes** | Parser aware of opcode argument types (registers, immediates etc.)|
-| No      | **Yes** | Smart `li`/`la` pseudo-op support |
+| No      | **Yes** | `li`/`la` pseudo-ops automatically adapts to size of constant |
 | No      | **Yes** | Unaligned load/store pseudo-op support |
 | No      | **Yes** | Full-address load/store pseudo-op support |
 
